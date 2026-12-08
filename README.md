@@ -77,41 +77,41 @@ Sunday                   385 commits         █████░░░░░░�
 🕑︎ Time Zone: America/Denver
 
 💬 Programming Languages: 
-TypeScript               7 hrs 10 mins       █████████████████░░░░░░░░   67.97 % 
-PHP                      1 hr 25 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.56 % 
-JavaScript               49 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.85 % 
-Prisma                   28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.55 % 
-SQL                      12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.92 % 
+TypeScript               6 hrs 19 mins       ██████████████████░░░░░░░   72.36 % 
+PHP                      1 hr 16 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.67 % 
+JavaScript               40 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.70 % 
+Prisma                   9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.78 % 
+JSON                     9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.77 % 
 
 🔥 Editors: 
-Antigravity IDE          4 hrs 48 mins       ███████████░░░░░░░░░░░░░░   45.71 % 
-VS Code                  4 hrs 12 mins       ██████████░░░░░░░░░░░░░░░   39.92 % 
-Copilot CLI              44 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.08 % 
-Antigravity Desktop      39 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.27 % 
-Copilot                  6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.02 % 
+Antigravity IDE          4 hrs 33 mins       █████████████░░░░░░░░░░░░   52.30 % 
+VS Code                  2 hrs 41 mins       ████████░░░░░░░░░░░░░░░░░   30.92 % 
+Copilot CLI              44 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.55 % 
+Antigravity Desktop      36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.00 % 
+Copilot                  6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.23 % 
 
 🐱‍💻 Projects: 
-university-recruitment-cr8 hrs 3 mins        ███████████████████░░░░░░   77.05 % 
-AGU-Academic-Hub         2 hrs 16 mins       █████░░░░░░░░░░░░░░░░░░░░   21.78 % 
-StudySpot                4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.69 % 
-nhubcode-tool-test       3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.48 % 
+university-recruitment-cr6 hrs 32 mins       ███████████████████░░░░░░   75.74 % 
+AGU-Academic-Hub         1 hr 58 mins        ██████░░░░░░░░░░░░░░░░░░░   22.83 % 
+StudySpot                4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.84 % 
+nhubcode-tool-test       3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.58 % 
 
 💻 Operating System: 
-Windows                  10 hrs 27 mins      █████████████████████████   100.00 % 
+Windows                  8 hrs 38 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 22 mins (32.27%)
+⏱ AI Coding Time: 3 hrs 12 mins (37.03%)
 
-✍️ 1,284 lines written by AI, 2,962 lines written by hand (30.24% AI-written)
+✍️ 1,284 lines written by AI, 2,676 lines written by hand (32.42% AI-written)
 
 🔤 974,070 Input Tokens, 63,350 Output Tokens
 
 💵 $32.77 Estimated AI Cost This Week
 
-🧠 8 AI Sessions, 24 AI Prompts
+🧠 7 AI Sessions, 21 AI Prompts
 
 GPT                      1,643 lines         ████████████████████████░   95.91 % 
 Gemini                   53 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   03.09 % 
@@ -119,10 +119,10 @@ Code                     17 lines            ░░░░░░░░░░░�
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 30.24% of written lines came from AI
-📄 Detailed Prompter — average 897 characters per prompt
+🧑‍💻 Mostly Hands-On — 32.42% of written lines came from AI
+📄 Detailed Prompter — average 999 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🔍 Hands-On Reviewer — 73.3% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 70.19% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -142,6 +142,6 @@ Go                       1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/DuyCaChef/DuyCaChef/main/assets/bar_graph.png)
 
 
- Last Updated on 07/12/2026 04:54:49 UTC
+ Last Updated on 08/12/2026 08:50:40 UTC
 <!--END_SECTION:waka-->
 
