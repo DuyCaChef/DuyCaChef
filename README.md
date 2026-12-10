@@ -77,46 +77,45 @@ Sunday                   385 commits         █████░░░░░░�
 🕑︎ Time Zone: America/Denver
 
 💬 Programming Languages: 
-TypeScript               5 hrs 17 mins       ███████████████████████░░   93.37 % 
-Prisma                   9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.75 % 
-JSON                     9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.73 % 
-JavaScript               2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.68 % 
-Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
+TypeScript               47 mins             ████████████████████░░░░░   79.49 % 
+JSON                     9 mins              ████░░░░░░░░░░░░░░░░░░░░░   15.46 % 
+JavaScript               2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.85 % 
+Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.74 % 
+Git Config               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.45 % 
 
 🔥 Editors: 
-Antigravity IDE          3 hrs 17 mins       ███████████████░░░░░░░░░░   58.11 % 
-VS Code                  1 hr 47 mins        ████████░░░░░░░░░░░░░░░░░   31.73 % 
-Copilot CLI              20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.10 % 
-Antigravity Desktop      9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.88 % 
-Copilot                  4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.19 % 
+VS Code                  30 mins             █████████████░░░░░░░░░░░░   50.47 % 
+Copilot CLI              20 mins             █████████░░░░░░░░░░░░░░░░   34.55 % 
+Antigravity IDE          4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.22 % 
+Copilot                  4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.77 % 
 
 🐱‍💻 Projects: 
-university-recruitment-cr5 hrs 37 mins       █████████████████████████   99.11 % 
-nhubcode-tool-test       3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.89 % 
+university-recruitment-cr56 mins             ████████████████████████░   94.95 % 
+nhubcode-tool-test       3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.05 % 
 
 💻 Operating System: 
-Windows                  5 hrs 40 mins       █████████████████████████   100.00 % 
+Windows                  1 hr                █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 28 mins (43.6%)
+⏱ AI Coding Time: 25 mins (42.85%)
 
-✍️ 0 lines written by AI, 2,228 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 30 lines written by hand (0.0% AI-written)
 
-🔤 587,911 Input Tokens, 8,266 Output Tokens
+🔤 438,665 Input Tokens, 4,230 Output Tokens
 
-💵 $1.63 Estimated AI Cost This Week
+💵 $1.38 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 18 AI Prompts
+🧠 3 AI Sessions, 6 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📄 Detailed Prompter — average 1,007 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
+📝 Concise Prompter — average 125 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -137,6 +136,6 @@ Go                       1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/DuyCaChef/DuyCaChef/main/assets/bar_graph.png)
 
 
- Last Updated on 09/12/2026 08:15:36 UTC
+ Last Updated on 10/12/2026 11:49:49 UTC
 <!--END_SECTION:waka-->
 
