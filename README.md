@@ -32,9 +32,9 @@ My hoppies is playing football, photography and coding
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-137%20hrs%2031%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-137%20hrs%2057%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-76%20hrs%2046%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-76%20hrs%2054%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-4-blue?style=flat)
 
@@ -77,45 +77,41 @@ Sunday                   385 commits         █████░░░░░░�
 🕑︎ Time Zone: America/Denver
 
 💬 Programming Languages: 
-TypeScript               47 mins             ████████████████████░░░░░   79.49 % 
-JSON                     9 mins              ████░░░░░░░░░░░░░░░░░░░░░   15.46 % 
-JavaScript               2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.85 % 
-Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.74 % 
-Git Config               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.45 % 
+JavaScript               14 mins             ██████████████░░░░░░░░░░░   54.83 % 
+Markdown                 4 mins              ████░░░░░░░░░░░░░░░░░░░░░   17.22 % 
+Text                     4 mins              ████░░░░░░░░░░░░░░░░░░░░░   15.03 % 
+JSON                     3 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.91 % 
 
 🔥 Editors: 
-VS Code                  30 mins             █████████████░░░░░░░░░░░░   50.47 % 
-Copilot CLI              20 mins             █████████░░░░░░░░░░░░░░░░   34.55 % 
-Antigravity IDE          4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.22 % 
-Copilot                  4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.77 % 
+VS Code                  26 mins             █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-university-recruitment-cr56 mins             ████████████████████████░   94.95 % 
-nhubcode-tool-test       3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.05 % 
+nhubcode-tool-test       26 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  1 hr                █████████████████████████   100.00 % 
+Windows                  26 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 25 mins (42.85%)
+⏱ AI Coding Time: 7 mins (29.9%)
 
-✍️ 0 lines written by AI, 30 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 4 lines written by hand (0.0% AI-written)
 
-🔤 438,665 Input Tokens, 4,230 Output Tokens
+🔤 127,268 Input Tokens, 2,211 Output Tokens
 
-💵 $1.38 Estimated AI Cost This Week
+💵 $0.59 Estimated AI Cost This Week
 
-🧠 3 AI Sessions, 6 AI Prompts
+🧠 2 AI Sessions, 8 AI Prompts
 
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Cline-Cli                0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 125 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
+📝 Concise Prompter — average 327 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -136,6 +132,6 @@ Go                       1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/DuyCaChef/DuyCaChef/main/assets/bar_graph.png)
 
 
- Last Updated on 10/12/2026 11:49:49 UTC
+ Last Updated on 11/12/2026 12:33:59 UTC
 <!--END_SECTION:waka-->
 
